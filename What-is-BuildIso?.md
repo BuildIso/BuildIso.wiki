@@ -118,6 +118,6 @@ The next planned update is scheduled for February 8, 2026, with additional impro
 
 Email: BuildIso@proton.me
 
-Website: https://buildiso.pages.dev/
+Website: https://buildiso.com
 
 This site is currently in beta. Suggestions, bug reports, and feature requests are welcome via email or the website discussions.
