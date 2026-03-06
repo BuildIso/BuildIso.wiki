@@ -89,7 +89,7 @@ This process requires no manual configuration and ensures that your ISO is ready
 
 Before using BuildIso, make sure you have the following:
 
-.NET runtime – Any version from 6 to 10.
+Changed: .NET Runtime is not required now because BuildIso includes .NET Runtime 10
 
 A valid bootloader – boot.bin must be exactly 512 bytes.
 
@@ -103,7 +103,7 @@ BuildIso is distributed under the MIT License, which allows you to freely modify
 
 ## Credits
 
-BuildIso was created by Src, with guidance and support from Copilot. The tool was designed to be simple, portable, and OSDev-friendly, focusing on speed, ease of use, and minimal configuration.
+BuildIso was created by BuildIso Team, with guidance and support from Copilot. The tool was designed to be simple, portable, and OSDev-friendly, focusing on speed, ease of use, and minimal configuration. (solo project)
 
 ## Support
 
@@ -112,12 +112,18 @@ https://srcfrcg.itch.io/buildiso
 
 ## Next Update
 
-The next planned update is scheduled for February 8, 2026, with additional improvements and enhancements to the ISO building process.
+The next planned update is scheduled for COMING SOON, with additional improvements and enhancements to the ISO building process.
 
 ## Contact
 
 Email: BuildIso@proton.me
 
 Website: https://buildiso.com
+Docs: https://docs.buildiso.com
+API: https://api.buildiso.com
 
 This site is currently in beta. Suggestions, bug reports, and feature requests are welcome via email or the website discussions.
+
+## LBA
+
+BuildIso don't give LBA Number.
