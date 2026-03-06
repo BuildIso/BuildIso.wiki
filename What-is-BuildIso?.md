@@ -126,4 +126,4 @@ This site is currently in beta. Suggestions, bug reports, and feature requests a
 
 ## LBA
 
-BuildIso don't give LBA Number.
+BuildIso does not return the LBA number.
